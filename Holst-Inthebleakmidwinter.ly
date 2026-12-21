@@ -23,7 +23,7 @@
   \chordmode {
   f1  d:m g:m/bes c2:sus4 c:7
   f1 d:m g2:m/bes c:7 f1
-  bes2./d f4:7 bes2 d:m d:m/a g:m/bes c1
+  bes2./d f4:7 bes2 d:m f/a g:m/bes c1
   f d:m g2:m/bes c:7 f1
   }
 }
@@ -35,7 +35,7 @@
   \set melismaBusyProperties = #'() 
     a4.( bes8) c4 a g2 f g4.( a8) g4 d g1 \break
     a4. bes8 c4 a g4.( g8) f2 g4( a g4.) f8 f1 \break
-    bes4. a8 bes4 c d( d) a( a) d( a) g( f) e2. \parenthesize c4 \break
+    bes4. a8 bes4 c d( d) a( a) c( a) g( f) e2. \parenthesize c4 \break
     a'4.( bes8) c4 a g2 f \slurSolid g4( a g4.) f8 f1 \bar "|."
   }
   \addlyrics { \set stanza = "1. " In the bleak mid -- win -- ter, frost -- y wind made moan, earth stood hard as i _ -- ron, wa -- ter like a stone; snow had fal -- len, snow on snow, _ snow _ on _ snow, _ in the bleak mid -- win -- ter, long _ _ a -- go. }
